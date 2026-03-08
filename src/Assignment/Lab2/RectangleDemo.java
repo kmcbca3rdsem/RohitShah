@@ -1,8 +1,7 @@
 package Assignment.Lab2;
 
 class Rectangle{
-    double length;
-    double width;
+    double length,width;
 
     double area() {
         return length*width;
